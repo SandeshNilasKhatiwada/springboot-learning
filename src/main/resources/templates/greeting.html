@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>Greeting</title>
+    <link rel="stylesheet" th:href="@{/css/greeting.css}" />
+  </head>
+  <body>
+    <div class="greeting-container">
+      <h1 class="title">Welcome!</h1>
+
+      <p class="greeting-message" th:text="'Hello, ' + ${name} + '! 🎉'"></p>
+      <p class="email-message" th:text="'Your email is: ' + ${email}"></p>
+
+      <a class="back-link" th:href="@{/}">Go Back</a>
+    </div>
+  </body>
+</html>

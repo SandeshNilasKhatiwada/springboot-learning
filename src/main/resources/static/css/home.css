@@ -1,0 +1,53 @@
+
+.container{
+    border: 2px solid #d0d2d3;
+    width: 500px;
+    padding: 20px;
+    margin-top: 5%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.title{
+    margin-top: 43px;
+   
+    text-align: center;
+}
+
+.register-form{
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.register-form > * {
+    margin-top: 20px;
+}
+
+button{
+    background-color: #4faff4;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input{
+    border-radius: 10px;
+    border: 1px solid #d0d2d3;
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+}
+input:focus{
+    outline: none;
+    border-color: #4faff4;
+    box-shadow: 0 0 5px rgba(79, 175, 244, 0.5);
+}
+
+button:hover{
+    background-color: #114e88;
+}

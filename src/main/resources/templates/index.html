@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>Home</title>
+    <link rel="stylesheet" th:href="@{/css/home.css}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Student Registration</h1>
+
+      <form class="register-form" th:action="@{/register}" method="post">
+        <input type="text" id="name" name="name" placeholder="name" required />
+        <br />
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="email"
+          required
+        />
+        <br />
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </body>
+</html>

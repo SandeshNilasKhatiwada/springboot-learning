@@ -1,0 +1,17 @@
+.greeting-container{
+    padding: 20px;
+    border: 2px solid #d0d2d3;
+    text-align: center;
+    width: 50%;
+    margin-left: 25%;
+}
+
+.back-link{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 30px;
+    background-color: #4faff4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
